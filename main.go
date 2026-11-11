@@ -102,8 +102,8 @@ var index = `<!DOCTYPE html>
     <h2>About</h2>
     <a href="https://github.com/moul/grpcbin">Developed</a> by <a href="https://manfred.life">Manfred Touron</a>, inspired by <a href="https://httpbin.org/">https://httpbin.org/</a>
     <!-- 100% privacy friendly analytics -->
-    <script async defer src="https://sa.moul.io/latest.js"></script>
-    <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
+    <script>window.aMoulBeforeSend=function(t,p){if(p&&typeof p==='object'){['url','referrer'].forEach(function(k){if(typeof p[k]==='string')p[k]=p[k].split(/[?#]/)[0]})}return p}</script><script defer src="https://a.moul.io/static/app.js?v=2" data-website-id="aa2ec462-e033-4f26-bd8b-5fe25d932c2a" data-exclude-search="true" data-exclude-hash="true" data-before-send="aMoulBeforeSend"></script>
+    
   </body>
 </html>
 `
